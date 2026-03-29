@@ -40,6 +40,7 @@
 #include <vector>
 #include <cctype>
 #include <math.h>
+#include <algorithm>
 
 // included for the parser
 #include <sstream>

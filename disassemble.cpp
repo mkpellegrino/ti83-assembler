@@ -3,6 +3,9 @@
 #include <fstream>
 #include <stdio.h>
 #include <string>
+#include <iomanip>
+#include <cmath>
+
 using namespace std;
 
 string bold_on=string("\e[1m");
